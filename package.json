@@ -11,7 +11,8 @@
     "lint": "eslint",
     "tipos": "next typegen && tsc --noEmit",
     "test": "vitest run",
-    "base:preparar": "tsx scripts/preparar-base.ts"
+    "base:preparar": "tsx scripts/preparar-base.ts",
+    "nube": "tsx scripts/nube.ts"
   },
   "dependencies": {
     "jose": "^6.3.1",

@@ -44,5 +44,11 @@ Usuarios: `supervisor@demo.test` y `operador@demo.test`, clave `demo-local`. Cre
 
 ## Publicarla
 
-Hace falta un MySQL accesible desde internet y las variables de `.env.example`. El cron de `vercel.json`
-repone los datos todos los días.
+Base en TiDB Cloud Starter y app en Vercel, las dos en São Paulo.
+
+1. Crear la instancia en TiDB Cloud y copiar host, usuario y contraseña.
+2. `npm run nube`: corre las pruebas de base contra TiDB, carga la demo y escribe `.env.vercel` (ignorado por Git).
+3. Importar el repo en Vercel y cargar `.env.vercel` solo en Production.
+
+El cron de `vercel.json` repone los datos todos los días. TiDB es compatible con MySQL, pero no es MySQL: por eso
+las mismas pruebas corren contra los dos.

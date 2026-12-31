@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+@theme {
+  --color-roca: #1f2a30;
+  --color-roca-2: #4d5b63;
+  --color-sal: #f3f5f4;
+  --color-linea: #d5dcda;
+  --color-casco: #f2b705;
+  --color-bien: #14694a;
+  --color-mal: #a62b1f;
+  --font-sans: "Segoe UI", system-ui, sans-serif;
+}
+
+body { background: var(--color-sal); color: var(--color-roca); }
+:focus-visible { outline: 3px solid var(--color-casco); outline-offset: 2px; }
